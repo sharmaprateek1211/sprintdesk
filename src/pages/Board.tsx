@@ -288,7 +288,7 @@ export default function Board() {
             required
           />
 
-          <Button className="w-full">
+          <Button className="w-full" type="submit">
             Create task
           </Button>
         </form>
